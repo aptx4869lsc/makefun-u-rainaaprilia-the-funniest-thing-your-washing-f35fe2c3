@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "I ran the spin cycle twice: once for the clothes, once for the dignity."
+ENTRY = "I lost a sock in the drum and I'm not apologising; I'm keeping it as evidence."
 
 
 def main() -> None:
@@ -11,4 +11,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-# rev 5
